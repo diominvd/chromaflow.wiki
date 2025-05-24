@@ -1,0 +1,1 @@
+The project adheres to the generally accepted [commit writing convention](https://www.conventionalcommits.org), as well as clear [semantic versioning](https://semver.org). 
